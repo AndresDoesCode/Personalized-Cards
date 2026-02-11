@@ -21,6 +21,7 @@ function Person7() {
           <li>I like Roblox</li>
           <li>I like Code</li>
           <li>I like Anime</li>
+          <li>I don't like country</li>
         </ul>
 
       </div>
